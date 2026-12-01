@@ -1,10 +1,9 @@
+
+import streamlit as st
 st.title("Customer Churn Prediction")
-st.subheader("Telecom Customer Churn Prediction System")
 st.write("Created by: Bhuvnesh Yadav")
 st.write("BCA 5th Semester")
 st.write("Machine Learning Project")
-st.write("This application predicts the churn risk of telecom customers.")
-import streamlit as st
 import pandas as pd
 from pathlib import Path
 from sklearn.model_selection import train_test_split
